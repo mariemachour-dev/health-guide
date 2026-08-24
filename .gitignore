@@ -1,0 +1,96 @@
+# Dependencies
+
+node_modules/
+**/node_modules/
+
+# Environment variables
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep example environment files
+
+!.env.example
+!**/.env.example
+
+# Logs
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and generated files
+
+dist/
+build/
+coverage/
+.vite/
+.cache/
+
+# Temporary files
+
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# ZIP archives and exported project copies
+
+*.zip
+
+# Debug and local development files
+
+backend/debug-*.js
+backend/fix-*.js
+backend/test-*.js
+backend/nul
+nul
+
+# Local reports and planning documents
+
+HEALTHGUIDE_*.md
+PROJECT_REPORT.md
+PLAN_DETAILLE_PROJET.md
+FEATURES_DOCUMENTATION.md
+TODO.md
+REVERT_WEIGHT_GOAL_CHANGES.md
+
+# Local images and test images
+
+Skin.jpg
+X-ray.jpg
+general.jpg
+logo.png
+WhatsApp Image *.jpeg
+
+# Local folders
+
+diagrammes/
+
+# IDE settings
+
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+
+Desktop.ini
+$RECYCLE.BIN/
+
+# Frontend generated files
+
+frontend/dist/
+frontend/build/
+
+# Backend generated files
+
+backend/uploads/
+backend/temp/
